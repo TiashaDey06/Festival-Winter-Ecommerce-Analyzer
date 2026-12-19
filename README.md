@@ -24,5 +24,15 @@ UCI Online Retail II Dataset.
 
 The original dataset is stored locally and is not included in this public repository.
 
-## Project Status
-In progress — data exploration, cleaning, and analysis.
+## Project Progress
+
+### Stage 1: Data Cleaning & Preparation — Completed
+- Loaded and merged both worksheets from the UCI Online Retail II dataset.
+- Identified and removed exact duplicate records.
+- Investigated missing values and retained records with missing Customer IDs.
+- Converted relevant columns to appropriate data types.
+- Investigated cancellations, unusual quantities, prices and non-product service records.
+- Created additional analytical columns, including Year, Month, YearMonth and TotalPrice.
+- Exported the prepared dataset as a CSV file.
+
+**Output:** Cleaned dataset containing approximately 1.02 million transaction records and 15 columns.
