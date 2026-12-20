@@ -1,23 +1,10 @@
-
-# Original and processed datasets
-data/raw/
-data/processed/
-
-# Python temporary files
-__pycache__/
-*.py[cod]
-
-# Jupyter Notebook temporary files
-.ipynb_checkpoints/
-
-# Private credentials
-.env
-*.pem
-
-# Virtual environment
-.venv/
 venv/
-
-# Operating system files
-.DS_Store
-Thumbs.db
+.env
+data/raw/
+data/clean/
+*.xlsx
+__pycache__/
+.ipynb_checkpoints/
+export_results.py
+load_to_mysql.py
+data/proccessed/

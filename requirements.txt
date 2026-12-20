@@ -1,7 +1,3 @@
-pandas
-numpy
-matplotlib
-seaborn
-openpyxl
 streamlit
-boto3
+pandas
+plotly
