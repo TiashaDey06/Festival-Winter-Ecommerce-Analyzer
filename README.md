@@ -3,6 +3,7 @@
 A solo data analytics project built during **AWS Winter Hacks (17–20 December 2026)**. It analyses 1.07 million real online-retail transactions to help a small gift shop decide what to stock, which products to fix and which customers to win back in the festive season.
 
 🔗 **Live dashboard:** https://festival-winter-ecommerce-analyzer.streamlit.app/
+
 (If the app is asleep, click 'Yes, get this app back up!' and wait about a minute.)
 
 ## Problem and audience
